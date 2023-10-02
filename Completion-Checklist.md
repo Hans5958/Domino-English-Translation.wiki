@@ -1,20 +1,3 @@
-## Contents
-
-- [Contents](#contents)
-- [⬜️ Base](#️-base)
-	- [✅ Dialog](#-dialog)
-	- [✅ Menu](#-menu)
-	- [✅ String Tables](#-string-tables)
-	- [⬜️ Manual](#️-manual)
-	- [⬜️ Module](#️-module)
-	- [✅ System](#-system)
-	- [✅ 240](#-240)
-	- [✅ Other](#-other)
-- [✅ 1.44](#-144)
-	- [✅ Dialog](#-dialog-1)
-	- [✅ Other](#-other-1)
-
-
 ## ⬜️ Base
 
 ### ✅ Dialog
