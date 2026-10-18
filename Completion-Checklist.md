@@ -170,8 +170,7 @@
 - [x] 52
 - [x] 53
 
-### ⬜️ Manual
-
+### ✅ Manual
 
 - [x] Index (index.html)
 - [x] Installation (install.html)
