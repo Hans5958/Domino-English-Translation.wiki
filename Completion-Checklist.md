@@ -172,6 +172,7 @@
 
 ### ⬜️ Manual
 
+
 - [x] Index (index.html)
 - [x] Installation (install.html)
 	- [x] System Requirements
@@ -180,87 +181,87 @@
 	- [x] Updating
 	- [x] Uninstalling
 	- [x] Port Settings (important)
-- [ ] Usage (use.html)
-	- [ ] Area Names
-	- [ ] Previewing Notes
-	- [ ] Placing a Note
-	- [ ] Playing
-	- [ ] Playing in the Middle
-	- [ ] Changing Note Length (Gate)
-	- [ ] Changing Note Strength (Velocity)
-	- [ ] Moving a Note
-	- [ ] Undoing
-	- [ ] Adjusting Snapping
-	- [ ] Removing a Note
-	- [ ] Changing Initial Gate and Velocity Values
-	- [ ] Changing Initial Gate and Velocity Values Based on Other Notes
-	- [ ] Moving Multiple Notes
-	- [ ] Removing Multiple Notes
-	- [ ] Duplicating Multiple Notes (Copy/Paste)
-	- [ ] Duplicating Multiple Notes (Move Duplicate)
-	- [ ] Changing Velocity Values of Multiple Notes
-	- [ ] Changing Gate and Velocity Values of Multiple Notes
-	- [ ] Slicing a Note
-	- [ ] Gradually Shifting the Timing of Multiple Notes (Stroke)
-	- [ ] Filtering Selection
-	- [ ] Transposing Between Octaves
-	- [ ] Switching Between Pen and Select Tools
-	- [ ] Changing Instrument
-	- [ ] Changing Volume and Pan of a Part
-	- [ ] Changing Volume and Pan Live
-	- [ ] Changing Pitch Bend and Expression Continuously (Mouse)
-	- [ ] Changing Pitch Bend and Expression Continuously (Selection)
-	- [ ] Copying Pitch Bend and Expression Curves
-	- [ ] Changing Current Track
-	- [ ] Displaying Notes Other Tracks at the Same Time (Onion Skin)
-	- [ ] Changing Tempo
-	- [ ] Editing Rhythm Track
-	- [ ] Changing Note Strength on Rhythm Track
-	- [ ] Converting a Track to a Rhythm Track
-	- [ ] Naming a Track
-	- [ ] Adding a Track
-	- [ ] Adding a Track Set for a Port
-	- [ ] Removing a Track
-	- [ ] Rearranging a Track
-	- [ ] Editing Multiple Tracks
-	- [ ] Playing a Specific Track
-	- [ ] Setting a Marker
-	- [ ] Setting the Time Signature
-	- [ ] Setting the Title and Other Project Properties
-	- [ ] Inserting a Comment Event
-	- [ ] Inserting an Exclusive Event
-	- [ ] Inserting a Control Change Event
-	- [ ] Inserting Multiple Control Change Events
-	- [ ] Playing in a Loop
-	- [ ] Syncing Playback Position with MIDI Devices
-	- [ ] Using Variables
-	- [ ] Recording in Real Time
-	- [ ] Recording in Steps
-	- [ ] Receiving System Exclusive events
-	- [ ] Saving a Project
-	- [ ] Opening a Project
-	- [ ] Adjusting End of Track
-	- [ ] Exporting as a MIDI File
-	- [ ] Backing Up
-	- [ ] Customizing Shortcut Keys
-	- [ ] Customizing the Toolbar
-	- [ ] Customizing Mouse Operations
-	- [ ] Customizing Curves and Lines
-- [ ] Sound Source Definition File Specifications (module.html)
-	- [ ] Overview
-	- [ ] Main Structure
-	- [ ] Sound Source Basic Information
-	- [ ] Option
-	- [ ] Instrument List Information
-	- [ ] Drum Set List Information
-	- [ ] Control Change Macro List Information
-	- [ ] Template List Information
-	- [ ] Default Data Information
-- [ ] Other (other.html)
-	- [ ] Bug Report
-	- [ ] Feature Request
-	- [ ] Acknowledgments
-	- [ ] FAQ
+- [x] Usage (use.html)
+	- [x] Area Names
+	- [x] Previewing Notes
+	- [x] Placing a Note
+	- [x] Playing
+	- [x] Playing in the Middle
+	- [x] Changing Note Length (Gate)
+	- [x] Changing Note Strength (Velocity)
+	- [x] Moving a Note
+	- [x] Undoing
+	- [x] Adjusting Snapping
+	- [x] Removing a Note
+	- [x] Changing Initial Gate and Velocity Values
+	- [x] Changing Initial Gate and Velocity Values Based on Other Notes
+	- [x] Moving Multiple Notes
+	- [x] Removing Multiple Notes
+	- [x] Duplicating Multiple Notes (Copy/Paste)
+	- [x] Duplicating Multiple Notes (Move Duplicate)
+	- [x] Changing Velocity Values of Multiple Notes
+	- [x] Changing Gate and Velocity Values of Multiple Notes
+	- [x] Slicing a Note
+	- [x] Gradually Shifting the Timing of Multiple Notes (Stroke)
+	- [x] Filtering Selection
+	- [x] Transposing Between Octaves
+	- [x] Switching Between Pen and Select Tools
+	- [x] Changing Instrument
+	- [x] Changing Volume and Pan of a Part
+	- [x] Changing Volume and Pan Live
+	- [x] Changing Pitch Bend and Expression Continuously (Mouse)
+	- [x] Changing Pitch Bend and Expression Continuously (Selection)
+	- [x] Copying Pitch Bend and Expression Curves
+	- [x] Changing Current Track
+	- [x] Displaying Notes Other Tracks at the Same Time (Onion Skin)
+	- [x] Changing Tempo
+	- [x] Editing Rhythm Track
+	- [x] Changing Note Strength on Rhythm Track
+	- [x] Converting a Track to a Rhythm Track
+	- [x] Naming a Track
+	- [x] Adding a Track
+	- [x] Adding a Track Set for a Port
+	- [x] Removing a Track
+	- [x] Rearranging a Track
+	- [x] Editing Multiple Tracks
+	- [x] Playing a Specific Track
+	- [x] Setting a Marker
+	- [x] Setting the Time Signature
+	- [x] Setting the Title and Other Project Properties
+	- [x] Inserting a Comment Event
+	- [x] Inserting an Exclusive Event
+	- [x] Inserting a Control Change Event
+	- [x] Inserting Multiple Control Change Events
+	- [x] Playing in a Loop
+	- [x] Syncing Playback Position with MIDI Devices
+	- [x] Using Variables
+	- [x] Recording in Real Time
+	- [x] Recording in Steps
+	- [x] Receiving System Exclusive events
+	- [x] Saving a Project
+	- [x] Opening a Project
+	- [x] Adjusting End of Track
+	- [x] Exporting as a MIDI File
+	- [x] Backing Up
+	- [x] Customizing Shortcut Keys
+	- [x] Customizing the Toolbar
+	- [x] Customizing Mouse Operations
+	- [x] Customizing Curves and Lines
+- [x] Sound Source Definition File Specifications (module.html)
+	- [x] Overview
+	- [x] Main Structure
+	- [x] Sound Source Basic Information
+	- [x] Option
+	- [x] Instrument List Information
+	- [x] Drum Set List Information
+	- [x] Control Change Macro List Information
+	- [x] Template List Information
+	- [x] Default Data Information
+- [x] Other (other.html)
+	- [x] Bug Report
+	- [x] Feature Request
+	- [x] Acknowledgments
+	- [x] FAQ
 - [ ] assets...
 
 ### ⬜️ Module
@@ -313,6 +314,28 @@
 ### ✅ Dialog
 
 - [x] 295.rc
+
+### ✅ Other
+
+- [x] readme.txt
+
+## ✅ 1.45
+
+### ✅ Dialog
+
+- [x] 30734.rc
+
+### ✅ StringTable
+
+- [x] 45.rc
+- [x] 47.rc
+- [x] 49.rc
+- [x] 50.rc
+- [x] 51.rc
+- [x] 52.rc
+- [x] 53.rc
+- [x] 54.rc
+- [x] 55.rc
 
 ### ✅ Other
 
